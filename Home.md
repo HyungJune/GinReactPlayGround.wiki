@@ -2,5 +2,6 @@
 
 - 사용 Tool
   - Gin
-  - React
+  - React => 반응적으로 채팅이 Flush가 될지..
   - DB는 미정
+  
